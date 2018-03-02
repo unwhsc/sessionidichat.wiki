@@ -1,7 +1,7 @@
 Ciao a tutti!
 
-L'evento
+L'evento più importante sponsorizzato da Unwhsc (nel server di Rudi) nel 2018 è quello che ha per topic “Il Jedismo”.
 
 
 
-https://www.facebook.com/groups/1801159123539488/
+( Vedi: https://www.facebook.com/groups/1801159123539488/ )
