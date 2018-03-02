@@ -1,6 +1,6 @@
 Ciao a tutti!
 
-Il
+l'evento
 
 
 https://www.facebook.com/groups/1801159123539488/
